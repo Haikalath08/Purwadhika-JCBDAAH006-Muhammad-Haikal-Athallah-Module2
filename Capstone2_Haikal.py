@@ -122,7 +122,9 @@ def pilih_list_menu(nama_menu, list_pilihan):
 ## Menggunakan fungsi untuk membuat CRUD agar lebih mudah digunakan dan dipanggil sesuai kebutuhan
 ## Menggunakan dictionary untuk menyimpan data karyawan agar lebih mudah diakses dan dimodifikasi
 
+##=====================
 ## READ
+##=====================
 
 def read_karyawan():
     while True:
@@ -221,7 +223,9 @@ def read_karyawan():
                 print("\n[X] Pilihan tidak ada. Silakan pilih 1-4.")
 
 
+##=====================
 ## CREATE
+##=====================
 
 def create_karyawan():  
 
@@ -333,9 +337,9 @@ def create_karyawan():
             print("\n[X] Pilihan tidak valid. Silakan pilih 1-2.")
         
 
-## ========
+##=====================
 ## UPDATE
-## ========
+##=====================
 ## Update data karyawan berdasarkan ID Karyawan dibikin menggunakan index untuk mencari karyawan yang mau diupdate
 def update_karyawan():
     while True:
@@ -397,7 +401,10 @@ def update_karyawan():
             print("\n[X] Pilihan tidak valid. Silakan pilih 1-2.")
 
 
+##=====================
 ## DELETE
+##=====================
+
 def delete_karyawan(): 
     while True:
         print("\n" + "=" * 70)
@@ -450,8 +457,10 @@ def delete_karyawan():
         else:
             print("\n [X] Pilihan tidak valid. Silakan pilih 1-2.")
 
-
+##=====================
 # BIKIN MENU UTAMA NYA 
+##=====================
+
 ## Menggunakan while loop untuk membuat menu utama yang bisa diulang-ulang sampai user memilih untuk keluar
 def main_menu(nama_admin):
     waktu = datetime.now().strftime("%A, %d %B %Y - %H:%M")
